@@ -3,10 +3,15 @@ Kleine sluis website lighthouse test.
 
 <p>
 Problemen:
+
 1. Image elements do not have [alt] attributes
+
 2. Links do not have a discernible name
+
 3. Background and foreground colors do not have a sufficient contrast ratio
+
 4. <html> element does not have a [lang] attribute
+
 5. Heading elements are not in a sequentially-descending order
 
 Betekenis:
@@ -26,7 +31,23 @@ Oplossing:
 
 <p>
 Handmatige test:
+Keyboard: je kan met het keyboard goed overweg op de website de tabindex is juist gebruikt via de DOM order.
 
+Screenreader: 
+De website bevat alle vereiste toegankelijkheidselementen:
+
+Alle afbeeldingen hebben correcte alt-tekst, met uitzondering van presentatieve afbeeldingen die een lege alt-waarde hebben (alt="").
+Alle bedieningselementen zijn voorzien van een label, inclusief aangepaste bedieningselementen met aria-label of aria-labelledby.
+Aangepaste bedieningselementen hebben een geschikte rol en noodzakelijke ARIA-attributen, zoals role="checkbox" en aria-checked voor een aangepaste checkbox.
+De informatie op de pagina volgt een logische volgorde in de DOM, zodat schermlezers de content correct aankondigen.
+Alle inhoud is toegankelijk voor schermlezers, tenzij expliciet verborgen met aria-hidden="true" wanneer nodig.
+
+interactive elements en headings and landmarks:
+
+De website bevat alle interactieve elementen en juiste koppen en landmarks:
+
+Interactieve elementen zoals knoppen, links en formulieren zijn correct gelabeld en toegankelijk.
+Koppen (H1-H6) en landmarks zoals <header>, <nav>, <main>, en <footer> zijn goed gestructureerd voor navigatie met schermlezers.
 
 
 
